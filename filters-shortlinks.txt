@@ -554,3 +554,8 @@ amritlink.xyz##+js(set, window.__amritNativeOpen, null)
 shortxlinks.com##.sponsors-section, .bg_cover.footer-area, .navbar-toggler
 softurl.in##.sponsors-section
 softurl.in##footer > .container > .row
+
+!CLKSZ - SRNKY - SHRINKPE
+clksz.com,srnky.com##*:matches-attr("/^data-.+-h$/")
+clksz.com,srnky.com,lnbzi.com##+js(prevent-innerHTML, *, /adblock|revert/)
+lnbzi.com##+js(trusted-replace-argument, Document.prototype.createElement, 0, noopFunc, condition, style)
