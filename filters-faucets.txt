@@ -411,3 +411,19 @@ faucet.gold##+js(nowoif, , *, obj)
 faucet.gold##+js(trusted-suppress-native-method, window.open, 'bcgame.sk', prevent)
 faucet.gold##+js(trusted-override-element-method, HTMLAnchorElement.prototype.click, a[target="_blank"][data-slot="base"], debug)
 $3p,frame,denyallow=cloudflare.com|bitcotasks.com|offerwall.me|timewall.io,redirect=noopframe,domain=faucet.gold
+
+!LINKSFLY - EARNCRYPTOWRS
+@@^$ghide,domain=linksfly.link|earncryptowrs.in
+@@/adlayer.php$script,domain=linksfly.link|earncryptowrs.in
+@@/popup_code.php$script,domain=linksfly.link|earncryptowrs.in
+@@/footerads.php$script,domain=linksfly.link|earncryptowrs.in
+@@/adjs.php$script,domain=linksfly.link|earncryptowrs.in
+@@/wpbanners_show.php$script,domain=linksfly.link|earncryptowrs.in
+@@/spcjs.php$script,domain=linksfly.link|earncryptowrs.in
+@@/serveads.php$script,domain=linksfly.link|earncryptowrs.in
+@@/asyncjs.php$script,domain=linksfly.link|earncryptowrs.in
+@@/exitsplash.php$script,domain=linksfly.link|earncryptowrs.in
+@@/abs/ok$script,domain=linksfly.link|earncryptowrs.in
+/abs/r$important,domain=linksfly.link|earncryptowrs.in
+linksfly.link,earncryptowrs.in##+js(no-fetch-if, /googletagservices\.com|googlesyndication\.com|a-ads\.com|bmcdn6\.com|dgbmining\.online|appsha-pnd\.ctengine\.io|cdn\.ccnsad\.com/, , '{"type": "opaque"}')
+linksfly.link,earncryptowrs.in##.fz-ad, #ad-wrap
