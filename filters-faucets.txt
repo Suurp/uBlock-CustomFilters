@@ -159,8 +159,9 @@ satoshifaucet.io##+js(trusted-create-html, div, <img src='/n5dev.png' onerror='(
 
 !BITFAUCET - SHIBPAY - EARNZILLA
 @@^$ghide,domain=earnzilla.net|shibpay.io|bitfaucet.net
+bitfaucet.net,shibpay.io,earnzilla.net##+js(noeval-if, /chp_?ad/)
 bitfaucet.net,shibpay.io,earnzilla.net##+js(no-fetch-if, /bmcdn6.com|googlesyndication.com/, , '{"type": "opaque"}')
-bitfaucet.net,shibpay.io,earnzilla.net##.bg-ldPageBg:has(> button ~ div > iframe), div:has(> :is([id^="bm-"], [id^="ZerAds"], [class^="cc"]))
+bitfaucet.net,shibpay.io,earnzilla.net##.bg-ldPageBg:has(> button ~ div > iframe), [id^="bm-"], [id^="ZerAds"], [class^="cc"], ins
 
 !FREELTC.FUN
 freeltc.fun##ins, div[style]:has(#banner-container), .ads, #fauform > iframe
